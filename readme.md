@@ -43,7 +43,7 @@ OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxx
 
 ### 4. Run the script  
 ```bash
-python prompt_chanining.py "AI in Healthcare"
+python prompt_chaining.py "AI in Healthcare"
 ```
 
 If the topic is too vague (e.g., `"stuff"`), the validation gate will stop the process.  
