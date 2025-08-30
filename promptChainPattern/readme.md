@@ -54,10 +54,13 @@ If the topic is too vague (e.g., `"stuff"`), the validation gate will stop the p
 
 ```
 .
-├── prompt_chanining.py     # Main code
-├── requirements.txt      # Python dependencies
-├── .env                  # Your API key (not in git)
-└── README.md             # Project documentation
+├── promptChainPattern/
+│   ├── prompt_chaining.py   # Main code
+│   └── readme.md            # Documentation for promptChainPattern
+├── requirements.txt         # Python dependencies
+├── .env                     # Your API key (not in git)
+└── README.md                # Project documentation
+
 ```
 
 ---
