@@ -52,7 +52,7 @@ agentic_router/
    ```bash
    pip install -r requirements.txt
 
-4. Configure your API key:
+4. Configure your API key: Create .env file and add the OPENAI_API_KEY
    ```bash
     OPENAI_API_KEY=sk-...
    ```

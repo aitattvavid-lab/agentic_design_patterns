@@ -1,10 +1,6 @@
-# Getting started
+from agentic_router.router import run_agentic_router
 
-def welcomeMessage(title):
-    print(f'Wecome to, {title}')
-
-
-if __name__ == '__main__':
-    welcomeMessage('Agentic Design Pattern')
-
+if __name__ == "__main__":
+    run_agentic_router("What's the temperature in Bengaluru?")
+    run_agentic_router("What new AI course is Educative releasing?")
 
