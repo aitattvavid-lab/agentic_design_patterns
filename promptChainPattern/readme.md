@@ -1,4 +1,4 @@
-# Document Chain  
+# Prompt Chain Agentic Pattern   
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)  
 ![Dependencies](https://img.shields.io/badge/dependencies-openai%20%7C%20pydantic%20%7C%20python--dotenv-brightgreen)  
